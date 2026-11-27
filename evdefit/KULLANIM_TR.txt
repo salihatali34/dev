@@ -1,0 +1,26 @@
+EVDEFIT - GÜNCELLENMİŞ PROJE
+
+İLK ÇALIŞTIRMA (Windows)
+1. ZIP dosyasını C:\dev\evdefit gibi kısa bir klasöre çıkarın.
+2. VS Code ile proje klasörünü açın (pubspec.yaml dosyasının bulunduğu klasör).
+3. Terminal > New Terminal açın.
+4. Şu komutları sırayla çalıştırın:
+   flutter doctor
+   flutter pub get
+   flutter run
+
+Android telefonda çalıştırmak için USB hata ayıklamayı açıp telefonu bağlayın.
+Emülatörde çalıştırmak için Android Studio'dan bir Android Emulator başlatın.
+
+BU SÜRÜMDE EKLENENLER
+- Favoriler ve oluşturulan antrenman planları cihazda kalıcı olarak saklanır.
+- Profil adı, fitness hedefi, antrenman seviyesi ve haftalık hedef düzenlenebilir ve saklanır.
+- Programım ekranından antrenman adı, türü ve notlarıyla plan oluşturulabilir; plan silinebilir.
+- Favoriler egzersiz listesinden eklenip çıkarılabilir ve Favorilerim sayfasında yönetilebilir.
+
+BİLİNEN SINIRLAR
+- AI Koç henüz gerçek bir yapay zekâ servisine bağlı değildir.
+- Premium ödeme, antrenman/su bildirimleri ve gerçek egzersiz video içerikleri henüz bağlı değildir.
+- Veriler şu an kullanıcı hesabında değil, yalnızca o cihazda saklanır. Uygulama verileri silinirse kaybolabilir.
+
+NOT: Bu ortamda Flutter/Dart SDK bulunmadığından Android derlemesi burada çalıştırılamadı. İlk açılışta flutter pub get komutu shared_preferences paketini kuracaktır.
